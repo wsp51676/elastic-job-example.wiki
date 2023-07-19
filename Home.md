@@ -1,15 +1,16 @@
 
 ###1.引入依赖
+
  <dependency>
             <groupId>com.dangdang</groupId>
             <artifactId>elastic-job-lite-core</artifactId>
             <version>2.1.5</version>
-        </dependency>
-        <dependency>
+ </dependency>
+ <dependency>
             <groupId>com.dangdang</groupId>
             <artifactId>elastic-job-lite-spring</artifactId>
             <version>2.1.5</version>
-        </dependency>
+ </dependency>
 
 ###2.配置定时任务类，继承SimpleJob接口；elasticjob还支持dataflow和script等功能
 @Slf4j
