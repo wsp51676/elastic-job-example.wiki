@@ -81,3 +81,6 @@ regCenter:
 ###6.下载控制台，可以使用已经fork下来的elastic-job-lite-console；解压开bin目录下windows下双击start.bat;bash下执行start.sh启动控制台
 
 ###7.输入控制台的ip:port;展示http://127.0.0.1:8899/# ；密码是root/root
+
+###8.zk的windows配置启动单机可以参考:我下载的是3.8.2
+https://blog.csdn.net/weixin_48526216/article/details/126689548
