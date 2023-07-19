@@ -1,5 +1,5 @@
 
-1.引入依赖
+###1.引入依赖
  <dependency>
             <groupId>com.dangdang</groupId>
             <artifactId>elastic-job-lite-core</artifactId>
@@ -10,7 +10,7 @@
             <artifactId>elastic-job-lite-spring</artifactId>
             <version>2.1.5</version>
         </dependency>
-2.配置定时任务类，继承SimpleJob接口；elasticjob还支持dataflow和script等功能
+###2.配置定时任务类，继承SimpleJob接口；elasticjob还支持dataflow和script等功能
 @Slf4j
 @Component("mySimpleJob")
 public class MySimpleJob implements SimpleJob {
@@ -32,7 +32,7 @@ public class MySimpleJob implements SimpleJob {
 
     }
 }
-3.新建zookeeper和任务的相关依赖配置
+###3.新建zookeeper和任务的相关依赖配置
 <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -66,11 +66,11 @@ public class MySimpleJob implements SimpleJob {
                 sharding-item-parameters="0=A,1=B,2=C"/>
 
 </beans>
-4.启动类上引入3中的xml配置
+###4.启动类上引入3中的xml配置
 @ImportResource(locations = {"classpath:schedule-job.xml"})
-5.在yml中配置zk的相关配置
+###5.在yml中配置zk的相关配置
 regCenter:
   serverList: localhost:2181
   namespace: springboot_elasticjob_wsp
-6.下载控制台，可以使用已经fork下来的elastic-job-lite-console；解压开bin目录下windows下双击start.bat;bash下执行start.sh启动控制台
-7.输入控制台的ip:port;展示http://127.0.0.1:8899/# ；密码是root/root
+###6.下载控制台，可以使用已经fork下来的elastic-job-lite-console；解压开bin目录下windows下双击start.bat;bash下执行start.sh启动控制台
+###7.输入控制台的ip:port;展示http://127.0.0.1:8899/# ；密码是root/root
