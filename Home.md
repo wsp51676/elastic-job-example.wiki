@@ -85,3 +85,6 @@ regCenter:
 
 ###8.zk的windows配置启动单机可以参考:我下载的是3.8.2
 https://blog.csdn.net/weixin_48526216/article/details/126689548
+
+###9.编写注解执行elastice处理
+https://www.freesion.com/article/4193818630/
