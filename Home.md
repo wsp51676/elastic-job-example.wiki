@@ -33,6 +33,7 @@ public class MySimpleJob implements SimpleJob {
 
     }
 }
+
 ###3.新建zookeeper和任务的相关依赖配置
 
 <?xml version="1.0" encoding="UTF-8"?>
